@@ -1,0 +1,45 @@
+/* Tailwind v4 Import */
+@import "tailwindcss";
+
+/* Global Typography */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, sans-serif;
+
+  /* Smooth premium font rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  scroll-behavior: smooth;
+}
+
+/* Box Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Premium Scrollbar (Raindrop style) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(200, 200, 200, 0.15);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 120, 0.35);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 120, 0.6);
+}
+
+/* Text Selection Glow */
+::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: black;
+}
